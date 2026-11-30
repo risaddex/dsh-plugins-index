@@ -547,11 +547,11 @@
       "versions": [
         {
           "version": "0.3.0",
-          "publishTimestamp": 1795880937,
+          "publishTimestamp": 1796038806,
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugin-ai-memory",
-            "commit": "61a8ced40a4e2530e176d2c28cf6b24a7831ce00"
+            "commit": "9f0ef4ea56425604968149a214f037630620113a"
           }
         },
         {
