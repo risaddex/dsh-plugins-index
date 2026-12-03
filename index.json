@@ -95,7 +95,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "d84442ae755971acefb9a13d519abbb7ba44d4de",
+            "commit": "cdf1d2cd65edee7e75271c3923b168cc58185ef8",
             "path": "packages/dsh-plugin-auto-review-allow"
           },
           "engines": {
@@ -139,7 +139,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "d84442ae755971acefb9a13d519abbb7ba44d4de",
+            "commit": "cdf1d2cd65edee7e75271c3923b168cc58185ef8",
             "path": "packages/dsh-plugin-context-otel"
           },
           "engines": {
@@ -157,6 +157,48 @@
           },
           "engines": {
             "dsh": ">=0.2.2-rc.3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-guedder-toolset",
+      "title": {
+        "en": "Guedder toolset",
+        "pt-br": "Toolset Guedder"
+      },
+      "description": {
+        "en": "Connects the Guedder toolset MCP server hosted on the Obot gateway. The gateway tools appear as mcp__guedder_toolset__* and the bearer token is kept in the credentials store (GUEDDER_MCP_TOKEN), never in configuration.",
+        "pt-br": "Conecta o servidor MCP do toolset Guedder hospedado no gateway Obot. As ferramentas do gateway aparecem como mcp__guedder_toolset__* e o token bearer fica no cofre de credenciais (GUEDDER_MCP_TOKEN), nunca na configuração."
+      },
+      "author": "risaddex",
+      "homepage": "https://github.com/risaddex/dsh-plugins/tree/main/packages/dsh-plugin-guedder-toolset",
+      "repository": {
+        "url": "https://github.com/risaddex/dsh-plugins",
+        "directory": "packages/dsh-plugin-guedder-toolset"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "mcp",
+          "obot",
+          "guedder"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796296905,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/risaddex/dsh-plugins",
+            "commit": "cdf1d2cd65edee7e75271c3923b168cc58185ef8",
+            "path": "packages/dsh-plugin-guedder-toolset"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5"
           }
         }
       ]
@@ -195,7 +237,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "d84442ae755971acefb9a13d519abbb7ba44d4de",
+            "commit": "cdf1d2cd65edee7e75271c3923b168cc58185ef8",
             "path": "packages/dsh-plugin-langsmith"
           },
           "engines": {
@@ -238,7 +280,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "d84442ae755971acefb9a13d519abbb7ba44d4de",
+            "commit": "cdf1d2cd65edee7e75271c3923b168cc58185ef8",
             "path": "packages/dsh-plugin-ombrello-toolset"
           },
           "engines": {
@@ -281,7 +323,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "d84442ae755971acefb9a13d519abbb7ba44d4de",
+            "commit": "cdf1d2cd65edee7e75271c3923b168cc58185ef8",
             "path": "packages/dsh-plugin-pencil"
           },
           "engines": {
@@ -324,11 +366,11 @@
       "versions": [
         {
           "version": "0.4.0",
-          "publishTimestamp": 1794331515,
+          "publishTimestamp": 1796261936,
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "d84442ae755971acefb9a13d519abbb7ba44d4de",
+            "commit": "cdf1d2cd65edee7e75271c3923b168cc58185ef8",
             "path": "packages/dsh-plugin-pr-autofix"
           },
           "engines": {
@@ -360,11 +402,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1796245948,
+          "publishTimestamp": 1796246455,
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "d84442ae755971acefb9a13d519abbb7ba44d4de",
+            "commit": "cdf1d2cd65edee7e75271c3923b168cc58185ef8",
             "path": "packages/dsh-plugin-prompt-map"
           },
           "engines": {
@@ -410,11 +452,52 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "d84442ae755971acefb9a13d519abbb7ba44d4de",
+            "commit": "cdf1d2cd65edee7e75271c3923b168cc58185ef8",
             "path": "packages/dsh-plugin-secure-env-ingress"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-skill-installer",
+      "title": {
+        "en": "Skill installer",
+        "pt-br": "Instalador de skills"
+      },
+      "description": {
+        "en": "Search the Obot skill catalog and install a skill into the session checkout or globally, with install records and uninstall.",
+        "pt-br": "Busque no catálogo de skills do Obot e instale no checkout da sessão ou global, com registro das instalações e desinstalação."
+      },
+      "author": "risaddex",
+      "homepage": "https://github.com/risaddex/dsh-plugins/tree/main/packages/dsh-plugin-skill-installer",
+      "repository": {
+        "url": "https://github.com/risaddex/dsh-plugins",
+        "directory": "packages/dsh-plugin-skill-installer"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "skills",
+          "obot"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796296905,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/risaddex/dsh-plugins",
+            "commit": "cdf1d2cd65edee7e75271c3923b168cc58185ef8",
+            "path": "packages/dsh-plugin-skill-installer"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.5"
           }
         }
       ]
@@ -426,8 +509,8 @@
         "pt-br": "Roteador de níveis"
       },
       "description": {
-        "en": "Tiered subagents: subagent_explore (low tier, read-only) and subagent_implement (mid tier). The lead keeps the high tier and its prompt cache; the child model follows the parent's provider family.",
-        "pt-br": "Subagentes por nível: subagent_explore (nível baixo, só leitura) e subagent_implement (nível médio). O agente principal fica no nível alto com o cache intacto; o modelo do filho segue a família do provider do pai."
+        "en": "Tiered subagents: subagent_explore (low, read-only), subagent_implement (mid) and subagent_delegate, which picks the tier from the task with a write/shell guard and an optional model judge. A feedback ledger and an offline-tuned policy make the decision self-improving; the lead keeps the high tier and its prompt cache.",
+        "pt-br": "Subagentes por nível: subagent_explore (baixo, só leitura), subagent_implement (médio) e subagent_delegate, que escolhe o nível pela tarefa com guarda de escrita/shell e um judge opcional. Um ledger de feedback e uma política ajustada offline tornam a decisão auto-melhorável; o agente principal fica no nível alto com o cache intacto."
       },
       "author": "risaddex",
       "homepage": "https://github.com/risaddex/dsh-plugins/tree/main/packages/dsh-plugin-tier-router",
@@ -446,6 +529,19 @@
         ]
       },
       "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1796296905,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/risaddex/dsh-plugins",
+            "commit": "cdf1d2cd65edee7e75271c3923b168cc58185ef8",
+            "path": "packages/dsh-plugin-tier-router"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3"
+          }
+        },
         {
           "version": "0.2.0",
           "publishTimestamp": 1796220181,
@@ -495,7 +591,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "d84442ae755971acefb9a13d519abbb7ba44d4de",
+            "commit": "cdf1d2cd65edee7e75271c3923b168cc58185ef8",
             "path": "packages/dsh-plugin-tool-diet"
           },
           "engines": {
@@ -546,14 +642,11 @@
       "versions": [
         {
           "version": "0.13.1",
-          "publishTimestamp": 1793893574,
+          "publishTimestamp": 1790985745,
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-notifier",
-            "commit": "18fa2bc9d7094449e9aeb5d2a0936c9fd7e3e9ef"
-          },
-          "engines": {
-            "dsh": "0.2.1-rc.5 || 0.2.2-rc.1"
+            "commit": "9d69dd7a8908fcfec6e20d92d56509764a8f23ec"
           }
         }
       ]
@@ -608,6 +701,44 @@
           },
           "engines": {
             "dsh": ">=0.2.0-rc.2"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-ai-memory",
+      "title": {
+        "en": "AI Memory",
+        "pt-br": "AI Memory"
+      },
+      "description": {
+        "en": "Runs the ai-memory lifecycle hooks, wires the ai-memory MCP server (local or remote workstream) and adds a left-rail panel to configure and verify the connection.",
+        "pt-br": "Executa os hooks de ciclo de vida do ai-memory, conecta o servidor MCP do ai-memory (local ou workstream remoto) e adiciona um painel no rail esquerdo para configurar e verificar a conexão."
+      },
+      "author": "risaddex",
+      "homepage": "https://github.com/risaddex/dsh-plugin-ai-memory",
+      "repository": {
+        "url": "https://github.com/risaddex/dsh-plugin-ai-memory"
+      },
+      "metadata": {
+        "category": "memory",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "ai-memory",
+          "memory",
+          "hooks",
+          "mcp"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1796038806,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/risaddex/dsh-plugin-ai-memory",
+            "commit": "9f0ef4ea56425604968149a214f037630620113a"
           }
         }
       ]
