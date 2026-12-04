@@ -8,6 +8,7 @@ HTTP without credentials, while the plugin repositories are private.
 
 | Plugin | Version | What it does |
 | - | - | - |
+| [@risaddex/dsh-plugin-ai-memory](https://github.com/risaddex/dsh-plugins) | 0.1.0 | Makes ai-memory the harness's global memory layer: runs its DSH lifecycle hooks for every session, forwards the session id to the MCP server so the scope is never guessed, and adds a left-sidebar panel with the inbox, the resolved scope and the connection settings. |
 | [dsh-plugin-auto-review-allow](https://github.com/risaddex/dsh-plugins) | 0.2.0 | Exempt named tools from the experimental Auto review gate, with a reason per entry, plus per-session grants granted from a three-option card and revocable from settings. |
 | [dsh-plugin-context-otel](https://github.com/risaddex/dsh-plugins) | 0.2.0 | Send one trace per turn to your OTLP collector: how big each request's context is, cache hit rate, tool result sizes and nested run_code calls. Sizes and names only, never content. |
 | [dsh-plugin-guedder-toolset](https://github.com/risaddex/dsh-plugins) | 0.1.0 | Connects the Guedder toolset MCP server hosted on the Obot gateway. The gateway tools appear as mcp__guedder_toolset__* and the bearer token is kept in the credentials store (GUEDDER_MCP_TOKEN), never in configuration. |

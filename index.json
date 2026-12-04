@@ -62,6 +62,49 @@
   },
   "plugins": [
     {
+      "name": "@risaddex/dsh-plugin-ai-memory",
+      "title": {
+        "en": "AI Memory",
+        "pt-br": "AI Memory"
+      },
+      "description": {
+        "en": "Makes ai-memory the harness's global memory layer: runs its DSH lifecycle hooks for every session, forwards the session id to the MCP server so the scope is never guessed, and adds a left-sidebar panel with the inbox, the resolved scope and the connection settings.",
+        "pt-br": "Faz do ai-memory a camada de memória global do harness: roda os hooks de ciclo de vida do DSH em toda sessão, encaminha o session id ao servidor MCP para o escopo nunca ser adivinhado, e adiciona um painel na barra esquerda com o inbox, o escopo resolvido e a configuração de conexão."
+      },
+      "author": "risaddex",
+      "homepage": "https://github.com/risaddex/dsh-plugins/tree/main/packages/dsh-plugin-ai-memory",
+      "repository": {
+        "url": "https://github.com/risaddex/dsh-plugins",
+        "directory": "packages/dsh-plugin-ai-memory"
+      },
+      "metadata": {
+        "category": "memory",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "ai-memory",
+          "memory",
+          "hooks",
+          "mcp"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796350052,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/risaddex/dsh-plugins",
+            "commit": "7048cadec5ea3c57bdd6f22c4090f0b76f12dc69",
+            "path": "packages/dsh-plugin-ai-memory"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-plugin-auto-review-allow",
       "title": {
         "en": "Auto review allowlist",
@@ -95,7 +138,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "c77d4dc36cd982e80fd97df5aa97d30db41683e7",
+            "commit": "7048cadec5ea3c57bdd6f22c4090f0b76f12dc69",
             "path": "packages/dsh-plugin-auto-review-allow"
           },
           "engines": {
@@ -139,7 +182,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "c77d4dc36cd982e80fd97df5aa97d30db41683e7",
+            "commit": "7048cadec5ea3c57bdd6f22c4090f0b76f12dc69",
             "path": "packages/dsh-plugin-context-otel"
           },
           "engines": {
@@ -194,7 +237,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "c77d4dc36cd982e80fd97df5aa97d30db41683e7",
+            "commit": "7048cadec5ea3c57bdd6f22c4090f0b76f12dc69",
             "path": "packages/dsh-plugin-guedder-toolset"
           },
           "engines": {
@@ -237,7 +280,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "c77d4dc36cd982e80fd97df5aa97d30db41683e7",
+            "commit": "7048cadec5ea3c57bdd6f22c4090f0b76f12dc69",
             "path": "packages/dsh-plugin-langsmith"
           },
           "engines": {
@@ -280,7 +323,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "c77d4dc36cd982e80fd97df5aa97d30db41683e7",
+            "commit": "7048cadec5ea3c57bdd6f22c4090f0b76f12dc69",
             "path": "packages/dsh-plugin-ombrello-toolset"
           },
           "engines": {
@@ -323,7 +366,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "c77d4dc36cd982e80fd97df5aa97d30db41683e7",
+            "commit": "7048cadec5ea3c57bdd6f22c4090f0b76f12dc69",
             "path": "packages/dsh-plugin-pencil"
           },
           "engines": {
@@ -370,7 +413,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "c77d4dc36cd982e80fd97df5aa97d30db41683e7",
+            "commit": "7048cadec5ea3c57bdd6f22c4090f0b76f12dc69",
             "path": "packages/dsh-plugin-pr-autofix"
           },
           "engines": {
@@ -419,7 +462,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "c77d4dc36cd982e80fd97df5aa97d30db41683e7",
+            "commit": "7048cadec5ea3c57bdd6f22c4090f0b76f12dc69",
             "path": "packages/dsh-plugin-prompt-map"
           },
           "engines": {
@@ -478,7 +521,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "c77d4dc36cd982e80fd97df5aa97d30db41683e7",
+            "commit": "7048cadec5ea3c57bdd6f22c4090f0b76f12dc69",
             "path": "packages/dsh-plugin-secure-env-ingress"
           },
           "engines": {
@@ -519,7 +562,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "c77d4dc36cd982e80fd97df5aa97d30db41683e7",
+            "commit": "7048cadec5ea3c57bdd6f22c4090f0b76f12dc69",
             "path": "packages/dsh-plugin-skill-installer"
           },
           "engines": {
@@ -561,7 +604,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "c77d4dc36cd982e80fd97df5aa97d30db41683e7",
+            "commit": "7048cadec5ea3c57bdd6f22c4090f0b76f12dc69",
             "path": "packages/dsh-plugin-tier-router"
           },
           "engines": {
@@ -617,7 +660,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "c77d4dc36cd982e80fd97df5aa97d30db41683e7",
+            "commit": "7048cadec5ea3c57bdd6f22c4090f0b76f12dc69",
             "path": "packages/dsh-plugin-tool-diet"
           },
           "engines": {
