@@ -8,7 +8,7 @@ HTTP without credentials, while the plugin repositories are private.
 
 | Plugin | Version | What it does |
 | - | - | - |
-| [@risaddex/dsh-plugin-ai-memory](https://github.com/risaddex/dsh-plugins) | 0.1.0 | Makes ai-memory the harness's global memory layer: runs its DSH lifecycle hooks for every session, forwards the session id to the MCP server so the scope is never guessed, and adds a left-sidebar panel with the inbox, the resolved scope and the connection settings. |
+| [@risaddex/dsh-plugin-ai-memory](https://github.com/risaddex/dsh-plugins) | 0.1.1 | Makes ai-memory the harness's global memory layer: runs its DSH lifecycle hooks for every session, forwards the session id to the MCP server so the scope is never guessed, and adds a left-sidebar panel with the inbox, the resolved scope and the connection settings. |
 | [dsh-plugin-auto-review-allow](https://github.com/risaddex/dsh-plugins) | 0.2.0 | Exempt named tools from the experimental Auto review gate, with a reason per entry, plus per-session grants granted from a three-option card and revocable from settings. |
 | [dsh-plugin-context-otel](https://github.com/risaddex/dsh-plugins) | 0.2.0 | Send one trace per turn to your OTLP collector: how big each request's context is, cache hit rate, tool result sizes and nested run_code calls. Sizes and names only, never content. |
 | [dsh-plugin-guedder-toolset](https://github.com/risaddex/dsh-plugins) | 0.1.0 | Connects the Guedder toolset MCP server hosted on the Obot gateway. The gateway tools appear as mcp__guedder_toolset__* and the bearer token is kept in the credentials store (GUEDDER_MCP_TOKEN), never in configuration. |
@@ -23,8 +23,7 @@ HTTP without credentials, while the plugin repositories are private.
 | [dsh-plugin-tool-diet](https://github.com/risaddex/dsh-plugins) | 0.2.0 | Hide tool schemas nobody calls (legacy aliases by default, plus any tool you name) so they stop riding in every model request. |
 | [dsh-notifier](https://github.com/risaddex/dsh-notifier) | 0.13.1 | Outbound notifications across 28 chat and push channels plus 6 inbound control channels, with a native Notify & Control UI and live outbound configuration. |
 | [dsh-skills-deck](https://github.com/risaddex/dsh-skills-deck) | 2.1.2 | Bundles Matt Pocock's engineering and productivity skills and an issue-tracker deck: maps, specs and tickets on GitHub, GitLab, local Markdown or Linear, with English as the default language. |
-| [dsh-plugin-ai-memory](https://github.com/risaddex/dsh-plugin-ai-memory) | 0.3.0 | Runs the ai-memory lifecycle hooks, wires the ai-memory MCP server (local or remote workstream) and adds a left-rail panel to configure and verify the connection. |
-| [@risaddex/event-relay-dsh-adapter](https://github.com/risaddex/dsh-plugins-index) | 0.2.0 | Central event relay (GitHub, Gitea, Alertmanager/Grafana and generic webhooks) with a DSH adapter: per-Mac long-poll consumer, durable local state, event cards grouped by subject, optional wake, and the fixed relay_subscribe/unsubscribe/unseen/accept/dismiss tools. |
+| [@risaddex/event-relay-dsh-adapter](https://github.com/risaddex/dsh-plugins-index) | 0.2.1 | Central event relay (GitHub, Gitea, Alertmanager/Grafana and generic webhooks) with a DSH adapter: per-Mac long-poll consumer, durable local state, event cards grouped by subject, optional wake, and the fixed relay_subscribe/unsubscribe/unseen/accept/dismiss tools. |
 
 ## Add it to DeepSeek Harness
 
