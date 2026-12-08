@@ -95,7 +95,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "78d6dfa6f2517ee8888bf8c715697e3ba8f4bc1d",
+            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
             "path": "packages/dsh-plugin-ai-memory"
           },
           "engines": {
@@ -151,7 +151,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "78d6dfa6f2517ee8888bf8c715697e3ba8f4bc1d",
+            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
             "path": "packages/dsh-plugin-auto-review-allow"
           },
           "engines": {
@@ -195,7 +195,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "78d6dfa6f2517ee8888bf8c715697e3ba8f4bc1d",
+            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
             "path": "packages/dsh-plugin-context-otel"
           },
           "engines": {
@@ -250,7 +250,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "78d6dfa6f2517ee8888bf8c715697e3ba8f4bc1d",
+            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
             "path": "packages/dsh-plugin-guedder-toolset"
           },
           "engines": {
@@ -293,7 +293,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "78d6dfa6f2517ee8888bf8c715697e3ba8f4bc1d",
+            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
             "path": "packages/dsh-plugin-langsmith"
           },
           "engines": {
@@ -336,7 +336,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "78d6dfa6f2517ee8888bf8c715697e3ba8f4bc1d",
+            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
             "path": "packages/dsh-plugin-ombrello-toolset"
           },
           "engines": {
@@ -379,7 +379,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "78d6dfa6f2517ee8888bf8c715697e3ba8f4bc1d",
+            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
             "path": "packages/dsh-plugin-pencil"
           },
           "engines": {
@@ -426,7 +426,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "78d6dfa6f2517ee8888bf8c715697e3ba8f4bc1d",
+            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
             "path": "packages/dsh-plugin-pr-autofix"
           },
           "engines": {
@@ -475,7 +475,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "78d6dfa6f2517ee8888bf8c715697e3ba8f4bc1d",
+            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
             "path": "packages/dsh-plugin-prompt-map"
           },
           "engines": {
@@ -534,7 +534,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "78d6dfa6f2517ee8888bf8c715697e3ba8f4bc1d",
+            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
             "path": "packages/dsh-plugin-secure-env-ingress"
           },
           "engines": {
@@ -575,7 +575,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "78d6dfa6f2517ee8888bf8c715697e3ba8f4bc1d",
+            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
             "path": "packages/dsh-plugin-skill-installer"
           },
           "engines": {
@@ -617,7 +617,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "78d6dfa6f2517ee8888bf8c715697e3ba8f4bc1d",
+            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
             "path": "packages/dsh-plugin-tier-router"
           },
           "engines": {
@@ -673,7 +673,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "78d6dfa6f2517ee8888bf8c715697e3ba8f4bc1d",
+            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
             "path": "packages/dsh-plugin-tool-diet"
           },
           "engines": {
@@ -691,6 +691,74 @@
           },
           "engines": {
             "dsh": ">=0.2.2-rc.3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-skills-deck",
+      "title": {
+        "en": "Skills deck",
+        "pt-br": "Skills deck"
+      },
+      "description": {
+        "en": "Bundles Matt Pocock's engineering and productivity skills and an issue-tracker deck: maps, specs and tickets on GitHub, GitLab, local Markdown or Linear, with English as the default language.",
+        "pt-br": "Traz as skills de engenharia e produtividade de Matt Pocock e um deck de issues: mapas, specs e tickets no GitHub, GitLab, Markdown local ou Linear, com inglês como idioma padrão."
+      },
+      "author": "risaddex",
+      "homepage": "https://github.com/risaddex/dsh-plugins/tree/main/packages/dsh-skills-deck/package",
+      "repository": {
+        "url": "https://github.com/risaddex/dsh-plugins",
+        "directory": "packages/dsh-skills-deck/package"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "skills",
+          "mattpocock",
+          "issue-tracker",
+          "wayfinder",
+          "linear"
+        ]
+      },
+      "versions": [
+        {
+          "version": "2.2.0",
+          "publishTimestamp": 1796728418,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/risaddex/dsh-plugins",
+            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
+            "path": "packages/dsh-skills-deck/package"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2"
+          }
+        },
+        {
+          "version": "2.1.2",
+          "publishTimestamp": 1795560114,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/risaddex/dsh-skills-deck",
+            "commit": "2d451de836c74cbeec18ddb8b4c8b53429244934"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2"
+          }
+        },
+        {
+          "version": "2.0.0-alpha.1",
+          "publishTimestamp": 1794850116,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/risaddex/dsh-skills-deck",
+            "commit": "dc186b60c88133b4efe101377be4dc7959a87e98"
+          },
+          "engines": {
+            "dsh": ">=0.2.0-rc.2"
           }
         }
       ]
@@ -729,60 +797,6 @@
             "type": "git",
             "url": "https://github.com/risaddex/dsh-notifier",
             "commit": "9d69dd7a8908fcfec6e20d92d56509764a8f23ec"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-skills-deck",
-      "title": {
-        "en": "Skills deck",
-        "pt-br": "Skills deck"
-      },
-      "description": {
-        "en": "Bundles Matt Pocock's engineering and productivity skills and an issue-tracker deck: maps, specs and tickets on GitHub, GitLab, local Markdown or Linear, with English as the default language.",
-        "pt-br": "Traz as skills de engenharia e produtividade de Matt Pocock e um deck de issues: mapas, specs e tickets no GitHub, GitLab, Markdown local ou Linear, com inglês como idioma padrão."
-      },
-      "author": "risaddex",
-      "homepage": "https://github.com/risaddex/dsh-skills-deck",
-      "repository": {
-        "url": "https://github.com/risaddex/dsh-skills-deck"
-      },
-      "metadata": {
-        "category": "tools",
-        "keywords": [
-          "dsh-plugin",
-          "deepseek-harness",
-          "skills",
-          "mattpocock",
-          "issue-tracker",
-          "wayfinder",
-          "linear"
-        ]
-      },
-      "versions": [
-        {
-          "version": "2.1.2",
-          "publishTimestamp": 1795560114,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/risaddex/dsh-skills-deck",
-            "commit": "2d451de836c74cbeec18ddb8b4c8b53429244934"
-          },
-          "engines": {
-            "dsh": ">=0.2.0-rc.2"
-          }
-        },
-        {
-          "version": "2.0.0-alpha.1",
-          "publishTimestamp": 1794850116,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/risaddex/dsh-skills-deck",
-            "commit": "dc186b60c88133b4efe101377be4dc7959a87e98"
-          },
-          "engines": {
-            "dsh": ">=0.2.0-rc.2"
           }
         }
       ]
