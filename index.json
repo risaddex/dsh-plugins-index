@@ -95,7 +95,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
+            "commit": "8360f40a339081e7b3c37df297bfd4843c0d0bd4",
             "path": "packages/dsh-plugin-ai-memory"
           },
           "engines": {
@@ -151,7 +151,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
+            "commit": "8360f40a339081e7b3c37df297bfd4843c0d0bd4",
             "path": "packages/dsh-plugin-auto-review-allow"
           },
           "engines": {
@@ -195,7 +195,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
+            "commit": "8360f40a339081e7b3c37df297bfd4843c0d0bd4",
             "path": "packages/dsh-plugin-context-otel"
           },
           "engines": {
@@ -250,7 +250,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
+            "commit": "8360f40a339081e7b3c37df297bfd4843c0d0bd4",
             "path": "packages/dsh-plugin-guedder-toolset"
           },
           "engines": {
@@ -293,7 +293,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
+            "commit": "8360f40a339081e7b3c37df297bfd4843c0d0bd4",
             "path": "packages/dsh-plugin-langsmith"
           },
           "engines": {
@@ -336,7 +336,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
+            "commit": "8360f40a339081e7b3c37df297bfd4843c0d0bd4",
             "path": "packages/dsh-plugin-ombrello-toolset"
           },
           "engines": {
@@ -379,7 +379,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
+            "commit": "8360f40a339081e7b3c37df297bfd4843c0d0bd4",
             "path": "packages/dsh-plugin-pencil"
           },
           "engines": {
@@ -426,7 +426,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
+            "commit": "8360f40a339081e7b3c37df297bfd4843c0d0bd4",
             "path": "packages/dsh-plugin-pr-autofix"
           },
           "engines": {
@@ -475,7 +475,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
+            "commit": "8360f40a339081e7b3c37df297bfd4843c0d0bd4",
             "path": "packages/dsh-plugin-prompt-map"
           },
           "engines": {
@@ -534,7 +534,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
+            "commit": "8360f40a339081e7b3c37df297bfd4843c0d0bd4",
             "path": "packages/dsh-plugin-secure-env-ingress"
           },
           "engines": {
@@ -575,7 +575,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
+            "commit": "8360f40a339081e7b3c37df297bfd4843c0d0bd4",
             "path": "packages/dsh-plugin-skill-installer"
           },
           "engines": {
@@ -617,7 +617,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
+            "commit": "8360f40a339081e7b3c37df297bfd4843c0d0bd4",
             "path": "packages/dsh-plugin-tier-router"
           },
           "engines": {
@@ -673,7 +673,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
+            "commit": "8360f40a339081e7b3c37df297bfd4843c0d0bd4",
             "path": "packages/dsh-plugin-tool-diet"
           },
           "engines": {
@@ -730,7 +730,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "80ec1f0ec58bbd518ffa0aebf4352f0f3439c79a",
+            "commit": "8360f40a339081e7b3c37df297bfd4843c0d0bd4",
             "path": "packages/dsh-skills-deck/package"
           },
           "engines": {
@@ -764,77 +764,40 @@
       ]
     },
     {
-      "name": "dsh-notifier",
+      "name": "dsh-spec-anchored",
       "title": {
-        "en": "Notifier & remote control",
-        "pt-br": "Notifier e controle remoto"
+        "en": "Spec-anchored method",
+        "pt-br": "Método spec-anchored"
       },
       "description": {
-        "en": "Outbound notifications across 28 chat and push channels plus 6 inbound control channels, with a native Notify & Control UI and live outbound configuration.",
-        "pt-br": "Notificações em 28 canais de chat e push e 6 canais de controle de entrada, com UI Notify & Control nativa e configuração de saída ao vivo."
+        "en": "The spec-anchored method as a plugin: sa-* skills, implementation protocol, agent contracts and policy, plus a progress panel that projects specs/ and .agent-runs/ (capability stage, run phase, ID coverage, terminal).",
+        "pt-br": "O método spec-anchored como plugin: skills sa-*, protocolo de implementação, contratos dos agentes e política, mais um painel de progresso que projeta specs/ e .agent-runs/ (estágio da capability, fase do run, cobertura de IDs, terminal)."
       },
       "author": "risaddex",
-      "homepage": "https://github.com/risaddex/dsh-notifier",
+      "homepage": "https://github.com/risaddex/dsh-plugins/tree/main/packages/dsh-spec-anchored",
       "repository": {
-        "url": "https://github.com/risaddex/dsh-notifier"
+        "url": "https://github.com/risaddex/dsh-plugins",
+        "directory": "packages/dsh-spec-anchored"
       },
       "metadata": {
-        "category": "notifications",
+        "category": "tools",
         "keywords": [
           "dsh-plugin",
           "deepseek-harness",
-          "notifications",
-          "telegram",
-          "webhook",
-          "remote-control"
+          "spec-anchored",
+          "spec-driven-development",
+          "ui"
         ]
       },
       "versions": [
         {
-          "version": "0.13.1",
-          "publishTimestamp": 1790985745,
+          "version": "0.2.0",
+          "publishTimestamp": 1796768077,
           "source": {
             "type": "git",
-            "url": "https://github.com/risaddex/dsh-notifier",
-            "commit": "9d69dd7a8908fcfec6e20d92d56509764a8f23ec"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-plugin-ai-memory",
-      "title": {
-        "en": "AI Memory",
-        "pt-br": "AI Memory"
-      },
-      "description": {
-        "en": "Runs the ai-memory lifecycle hooks, wires the ai-memory MCP server (local or remote workstream) and adds a left-rail panel to configure and verify the connection.",
-        "pt-br": "Executa os hooks de ciclo de vida do ai-memory, conecta o servidor MCP do ai-memory (local ou workstream remoto) e adiciona um painel no rail esquerdo para configurar e verificar a conexão."
-      },
-      "author": "risaddex",
-      "homepage": "https://github.com/risaddex/dsh-plugin-ai-memory",
-      "repository": {
-        "url": "https://github.com/risaddex/dsh-plugin-ai-memory"
-      },
-      "metadata": {
-        "category": "memory",
-        "keywords": [
-          "dsh-plugin",
-          "deepseek-harness",
-          "ai-memory",
-          "memory",
-          "hooks",
-          "mcp"
-        ]
-      },
-      "versions": [
-        {
-          "version": "0.3.0",
-          "publishTimestamp": 1796340437,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/risaddex/dsh-plugin-ai-memory",
-            "commit": "f4f0dbd0d25c8a84c34ac784ab999361aa08310d"
+            "url": "https://github.com/risaddex/dsh-plugins",
+            "commit": "8360f40a339081e7b3c37df297bfd4843c0d0bd4",
+            "path": "packages/dsh-spec-anchored"
           }
         }
       ]
