@@ -696,6 +696,41 @@
       ]
     },
     {
+      "name": "@risaddex/dsh-plugin-tier-router",
+      "title": {
+        "en": "Tier router",
+        "pt-br": "Roteador de níveis"
+      },
+      "description": {
+        "en": "Tiered subagents: subagent_explore (low, read-only), subagent_implement (mid) and subagent_delegate, which picks the tier from the task with a write/shell guard and an optional model judge. A feedback ledger and an offline-tuned policy make the decision self-improving; the lead keeps the high tier and its prompt cache.",
+        "pt-br": "Subagentes por nível: subagent_explore (baixo, só leitura), subagent_implement (médio) e subagent_delegate, que escolhe o nível pela tarefa com guarda de escrita/shell e um judge opcional. Um ledger de feedback e uma política ajustada offline tornam a decisão auto-melhorável; o agente principal fica no nível alto com o cache intacto."
+      },
+      "author": "risaddex",
+      "homepage": "https://www.npmjs.com/package/@risaddex/dsh-plugin-tier-router",
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "subagent",
+          "model-tier",
+          "cost"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.4.0",
+          "publishTimestamp": 1797947299,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3"
+          }
+        }
+      ]
+    },
+    {
       "name": "dsh-plugin-tool-diet",
       "title": {
         "en": "Tool diet",
