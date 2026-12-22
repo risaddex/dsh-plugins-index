@@ -57,10 +57,59 @@
           "en": "Permissions",
           "pt-br": "Permissões"
         }
+      },
+      "agents": {
+        "title": {
+          "en": "Agents",
+          "pt-br": "Agentes"
+        }
       }
     }
   },
   "plugins": [
+    {
+      "name": "@risaddex/dsh-plugin-a2a",
+      "title": {
+        "en": "A2A messaging",
+        "pt-br": "Mensagens A2A"
+      },
+      "description": {
+        "en": "Implements A2A (Agent2Agent) messaging between DSH sessions: address another session by session id, root task or topic, deliver a message to a live session and wake it, or queue it durably for a closed one.",
+        "pt-br": "Implementa mensagens A2A (Agent2Agent) entre sessões do DSH: endereça outra sessão por id, tarefa raiz ou tópico, entrega a mensagem a uma sessão ativa (e a acorda) ou a enfileira de forma durável para uma sessão fechada."
+      },
+      "author": "risaddex",
+      "homepage": "https://github.com/risaddex/dsh-plugins/tree/main/packages/dsh-plugin-a2a",
+      "repository": {
+        "url": "https://github.com/risaddex/dsh-plugins",
+        "directory": "packages/dsh-plugin-a2a"
+      },
+      "metadata": {
+        "category": "agents",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "a2a",
+          "agent2agent",
+          "messaging",
+          "sessions"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796901395,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/risaddex/dsh-plugins",
+            "commit": "797266f191011697f47679ea02cbf661895de6a1",
+            "path": "packages/dsh-plugin-a2a"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ]
+    },
     {
       "name": "@risaddex/dsh-plugin-ai-memory",
       "title": {
@@ -90,25 +139,12 @@
       },
       "versions": [
         {
-          "version": "0.2.0",
-          "publishTimestamp": 1796836253,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "6bf919eb01acaaa14aaae4837f2fc72e62d955c7",
-            "path": "packages/dsh-plugin-ai-memory"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.5"
-          }
-        },
-        {
           "version": "0.1.1",
-          "publishTimestamp": 1796645498,
+          "publishTimestamp": 1796901395,
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "8360f40a339081e7b3c37df297bfd4843c0d0bd4",
+            "commit": "797266f191011697f47679ea02cbf661895de6a1",
             "path": "packages/dsh-plugin-ai-memory"
           },
           "engines": {
@@ -164,7 +200,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "6bf919eb01acaaa14aaae4837f2fc72e62d955c7",
+            "commit": "797266f191011697f47679ea02cbf661895de6a1",
             "path": "packages/dsh-plugin-auto-review-allow"
           },
           "engines": {
@@ -204,11 +240,11 @@
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1795880524,
+          "publishTimestamp": 1796852051,
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "6bf919eb01acaaa14aaae4837f2fc72e62d955c7",
+            "commit": "797266f191011697f47679ea02cbf661895de6a1",
             "path": "packages/dsh-plugin-context-otel"
           },
           "engines": {
@@ -226,6 +262,48 @@
           },
           "engines": {
             "dsh": ">=0.2.2-rc.3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-git-interactive-context",
+      "title": {
+        "en": "Desktop Git context",
+        "pt-br": "Contexto Git no Desktop"
+      },
+      "description": {
+        "en": "Adds the local Git wrapper instruction to one explicitly requested Desktop task (/git-interactive).",
+        "pt-br": "Injeta a instrução do wrapper Git local em uma tarefa explicitamente solicitada no Desktop (/git-interactive)."
+      },
+      "author": "risaddex",
+      "homepage": "https://github.com/risaddex/dsh-plugins/tree/main/packages/dsh-plugin-git-interactive-context",
+      "repository": {
+        "url": "https://github.com/risaddex/dsh-plugins",
+        "directory": "packages/dsh-plugin-git-interactive-context"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "git",
+          "desktop",
+          "context"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797371931,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/risaddex/dsh-plugins",
+            "commit": "797266f191011697f47679ea02cbf661895de6a1",
+            "path": "packages/dsh-plugin-git-interactive-context"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
           }
         }
       ]
@@ -263,7 +341,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "6bf919eb01acaaa14aaae4837f2fc72e62d955c7",
+            "commit": "797266f191011697f47679ea02cbf661895de6a1",
             "path": "packages/dsh-plugin-guedder-toolset"
           },
           "engines": {
@@ -295,18 +373,32 @@
           "deepseek-harness",
           "langsmith",
           "langchain",
+          "langfuse",
           "tracing",
           "observability"
         ]
       },
       "versions": [
         {
+          "version": "0.3.0",
+          "publishTimestamp": 1796906907,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/risaddex/dsh-plugins",
+            "commit": "797266f191011697f47679ea02cbf661895de6a1",
+            "path": "packages/dsh-plugin-langsmith"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.5"
+          }
+        },
+        {
           "version": "0.2.0",
           "publishTimestamp": 1794942045,
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "6bf919eb01acaaa14aaae4837f2fc72e62d955c7",
+            "commit": "8360f40a339081e7b3c37df297bfd4843c0d0bd4",
             "path": "packages/dsh-plugin-langsmith"
           },
           "engines": {
@@ -349,7 +441,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "6bf919eb01acaaa14aaae4837f2fc72e62d955c7",
+            "commit": "797266f191011697f47679ea02cbf661895de6a1",
             "path": "packages/dsh-plugin-ombrello-toolset"
           },
           "engines": {
@@ -392,7 +484,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "6bf919eb01acaaa14aaae4837f2fc72e62d955c7",
+            "commit": "797266f191011697f47679ea02cbf661895de6a1",
             "path": "packages/dsh-plugin-pencil"
           },
           "engines": {
@@ -439,7 +531,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "6bf919eb01acaaa14aaae4837f2fc72e62d955c7",
+            "commit": "797266f191011697f47679ea02cbf661895de6a1",
             "path": "packages/dsh-plugin-pr-autofix"
           },
           "engines": {
@@ -488,7 +580,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "6bf919eb01acaaa14aaae4837f2fc72e62d955c7",
+            "commit": "797266f191011697f47679ea02cbf661895de6a1",
             "path": "packages/dsh-plugin-prompt-map"
           },
           "engines": {
@@ -547,54 +639,11 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "6bf919eb01acaaa14aaae4837f2fc72e62d955c7",
+            "commit": "797266f191011697f47679ea02cbf661895de6a1",
             "path": "packages/dsh-plugin-secure-env-ingress"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.5"
-          }
-        }
-      ]
-    },
-    {
-      "name": "@risaddex/dsh-plugin-session-hover",
-      "title": {
-        "en": "Session hover card",
-        "pt-br": "Hover da sessão"
-      },
-      "description": {
-        "en": "Choose which context properties a Session's hover card shows. Each plugin registers its own property by id, and the ordered list is edited in Settings with search, or in this plugin's config.",
-        "pt-br": "Escolha quais propriedades do contexto o card de hover de uma sessão mostra. Cada plugin registra a sua propriedade por id, e a lista ordenada é editada em Settings com busca, ou no config deste plugin."
-      },
-      "author": "risaddex",
-      "homepage": "https://github.com/risaddex/dsh-plugins/tree/main/packages/dsh-plugin-session-hover",
-      "repository": {
-        "url": "https://github.com/risaddex/dsh-plugins",
-        "directory": "packages/dsh-plugin-session-hover"
-      },
-      "metadata": {
-        "category": "ui",
-        "keywords": [
-          "dsh-plugin",
-          "deepseek-harness",
-          "hover",
-          "session",
-          "context",
-          "sidebar"
-        ]
-      },
-      "versions": [
-        {
-          "version": "0.1.0",
-          "publishTimestamp": 1796836225,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "6bf919eb01acaaa14aaae4837f2fc72e62d955c7",
-            "path": "packages/dsh-plugin-session-hover"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.5 <0.3.0"
           }
         }
       ]
@@ -631,7 +680,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "6bf919eb01acaaa14aaae4837f2fc72e62d955c7",
+            "commit": "797266f191011697f47679ea02cbf661895de6a1",
             "path": "packages/dsh-plugin-skill-installer"
           },
           "engines": {
@@ -641,7 +690,7 @@
       ]
     },
     {
-      "name": "dsh-plugin-tier-router",
+      "name": "@risaddex/dsh-plugin-tier-router",
       "title": {
         "en": "Tier router",
         "pt-br": "Roteador de níveis"
@@ -668,61 +717,13 @@
       },
       "versions": [
         {
-          "version": "0.3.0",
-          "publishTimestamp": 1796296905,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "6bf919eb01acaaa14aaae4837f2fc72e62d955c7",
-            "path": "packages/dsh-plugin-tier-router"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.3"
-          }
-        },
-        {
-          "version": "0.2.0",
-          "publishTimestamp": 1796220181,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "d84442ae755971acefb9a13d519abbb7ba44d4de",
-            "path": "packages/dsh-plugin-tier-router"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.3"
-          }
-        }
-      ]
-    },
-    {
-      "name": "@risaddex/dsh-plugin-tier-router",
-      "title": {
-        "en": "Tier router",
-        "pt-br": "Roteador de níveis"
-      },
-      "description": {
-        "en": "Tiered subagents: subagent_explore (low, read-only), subagent_implement (mid) and subagent_delegate, which picks the tier from the task with a write/shell guard and an optional model judge. A feedback ledger and an offline-tuned policy make the decision self-improving; the lead keeps the high tier and its prompt cache.",
-        "pt-br": "Subagentes por nível: subagent_explore (baixo, só leitura), subagent_implement (médio) e subagent_delegate, que escolhe o nível pela tarefa com guarda de escrita/shell e um judge opcional. Um ledger de feedback e uma política ajustada offline tornam a decisão auto-melhorável; o agente principal fica no nível alto com o cache intacto."
-      },
-      "author": "risaddex",
-      "homepage": "https://www.npmjs.com/package/@risaddex/dsh-plugin-tier-router",
-      "metadata": {
-        "category": "tools",
-        "keywords": [
-          "dsh-plugin",
-          "deepseek-harness",
-          "subagent",
-          "model-tier",
-          "cost"
-        ]
-      },
-      "versions": [
-        {
           "version": "0.4.0",
-          "publishTimestamp": 1797947299,
+          "publishTimestamp": 1797952507,
           "source": {
-            "type": "npm"
+            "type": "git",
+            "url": "https://github.com/risaddex/dsh-plugins",
+            "commit": "797266f191011697f47679ea02cbf661895de6a1",
+            "path": "packages/dsh-plugin-tier-router"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.3"
@@ -731,7 +732,7 @@
       ]
     },
     {
-      "name": "dsh-plugin-tool-diet",
+      "name": "@risaddex/dsh-plugin-tool-diet",
       "title": {
         "en": "Tool diet",
         "pt-br": "Dieta de tools"
@@ -741,11 +742,7 @@
         "pt-br": "Esconde schemas de tools que ninguém chama (aliases legados por padrão, mais as tools que você nomear) para que parem de viajar em todo request ao modelo."
       },
       "author": "risaddex",
-      "homepage": "https://github.com/risaddex/dsh-plugins/tree/main/packages/dsh-plugin-tool-diet",
-      "repository": {
-        "url": "https://github.com/risaddex/dsh-plugins",
-        "directory": "packages/dsh-plugin-tool-diet"
-      },
+      "homepage": "https://www.npmjs.com/package/@risaddex/dsh-plugin-tool-diet",
       "metadata": {
         "category": "tools",
         "keywords": [
@@ -760,25 +757,9 @@
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1796152082,
+          "publishTimestamp": 1797949800,
           "source": {
-            "type": "git",
-            "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "6bf919eb01acaaa14aaae4837f2fc72e62d955c7",
-            "path": "packages/dsh-plugin-tool-diet"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.3"
-          }
-        },
-        {
-          "version": "0.1.0",
-          "publishTimestamp": 1794958170,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "86b2b3991402290a6000522d53d5b89347fb612a",
-            "path": "packages/dsh-plugin-tool-diet"
+            "type": "npm"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.3"
@@ -815,11 +796,11 @@
       "versions": [
         {
           "version": "0.1.0-rc.1",
-          "publishTimestamp": 1796828779,
+          "publishTimestamp": 1796901395,
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "6bf919eb01acaaa14aaae4837f2fc72e62d955c7",
+            "commit": "797266f191011697f47679ea02cbf661895de6a1",
             "path": "packages/dsh-plugin-worktree-root"
           },
           "engines": {
@@ -839,11 +820,7 @@
         "pt-br": "Traz as skills de engenharia e produtividade de Matt Pocock e um deck de issues: mapas, specs e tickets no GitHub, GitLab, Markdown local ou Linear, com inglês como idioma padrão."
       },
       "author": "risaddex",
-      "homepage": "https://github.com/risaddex/dsh-plugins/tree/main/packages/dsh-skills-deck/package",
-      "repository": {
-        "url": "https://github.com/risaddex/dsh-plugins",
-        "directory": "packages/dsh-skills-deck/package"
-      },
+      "homepage": "https://www.npmjs.com/package/dsh-skills-deck",
       "metadata": {
         "category": "tools",
         "keywords": [
@@ -859,12 +836,9 @@
       "versions": [
         {
           "version": "2.2.0",
-          "publishTimestamp": 1796728418,
+          "publishTimestamp": 1797949899,
           "source": {
-            "type": "git",
-            "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "6bf919eb01acaaa14aaae4837f2fc72e62d955c7",
-            "path": "packages/dsh-skills-deck/package"
+            "type": "npm"
           },
           "engines": {
             "dsh": ">=0.2.0-rc.2"
@@ -929,7 +903,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "6bf919eb01acaaa14aaae4837f2fc72e62d955c7",
+            "commit": "797266f191011697f47679ea02cbf661895de6a1",
             "path": "packages/dsh-spec-anchored"
           }
         }
