@@ -173,11 +173,55 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
+            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
             "path": "packages/dsh-plugin-auto-review-allow"
           },
           "engines": {
             "dsh": ">=0.2.1-rc.5"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-plugin-connect-cards",
+      "title": {
+        "en": "Connect cards",
+        "pt-br": "Cards de conexão"
+      },
+      "description": {
+        "en": "Grok-bot style cards for a password, env-var values and custom MCP connectors. The secret goes browser -> Host straight into dsh-vault or the credentials store; the OAuth card starts ctx.mcpManager.startAuthorization; connect_mcp adds a custom MCP server to the mcp-manager servers setting at runtime.",
+        "pt-br": "Cards no estilo grok-bot para password, envvars e conectores MCP customizados. O segredo vai do browser direto para o dsh-vault ou o credentials store; o card de OAuth chama ctx.mcpManager.startAuthorization; connect_mcp registra o servidor MCP na hora, no setting servers do mcp-manager."
+      },
+      "author": "risaddex",
+      "homepage": "https://github.com/risaddex/dsh-plugins/tree/main/packages/dsh-plugin-connect-cards",
+      "repository": {
+        "url": "https://github.com/risaddex/dsh-plugins",
+        "directory": "packages/dsh-plugin-connect-cards"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "mcp",
+          "oauth",
+          "vault",
+          "action-card",
+          "credentials"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1797970642,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/risaddex/dsh-plugins",
+            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
+            "path": "packages/dsh-plugin-connect-cards"
+          },
+          "engines": {
+            "dsh": "0.3.0-rc.4 || ^0.3.0-rc.2 || >=0.3.0-rc.4"
           }
         }
       ]
@@ -217,7 +261,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
+            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
             "path": "packages/dsh-plugin-context-otel"
           },
           "engines": {
@@ -272,7 +316,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
+            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
             "path": "packages/dsh-plugin-git-interactive-context"
           },
           "engines": {
@@ -314,7 +358,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
+            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
             "path": "packages/dsh-plugin-guedder-toolset"
           },
           "engines": {
@@ -358,7 +402,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
+            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
             "path": "packages/dsh-plugin-langsmith"
           },
           "engines": {
@@ -414,7 +458,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
+            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
             "path": "packages/dsh-plugin-ombrello-toolset"
           },
           "engines": {
@@ -457,7 +501,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
+            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
             "path": "packages/dsh-plugin-pencil"
           },
           "engines": {
@@ -504,7 +548,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
+            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
             "path": "packages/dsh-plugin-pr-autofix"
           },
           "engines": {
@@ -553,7 +597,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
+            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
             "path": "packages/dsh-plugin-prompt-map"
           },
           "engines": {
@@ -612,7 +656,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
+            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
             "path": "packages/dsh-plugin-secure-env-ingress"
           },
           "engines": {
@@ -653,7 +697,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
+            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
             "path": "packages/dsh-plugin-skill-installer"
           },
           "engines": {
@@ -729,48 +773,6 @@
           },
           "engines": {
             "dsh": ">=0.2.2-rc.3"
-          }
-        }
-      ]
-    },
-    {
-      "name": "@risaddex/dsh-plugin-worktree-root",
-      "title": {
-        "en": "Worktree pool root",
-        "pt-br": "Raiz do pool de worktrees"
-      },
-      "description": {
-        "en": "Replaces the host worktree service so a worktree created from inside another worktree lands as a sibling in the primary checkout's pool. `from` and the default HEAD still resolve in the calling checkout. The Forge panel's cleanup switch still targets the built-in row; set retainOnArchive on this bundle's row instead.",
-        "pt-br": "Substitui o serviço de worktree do host para que uma worktree criada de dentro de outra nasça como irmã no pool do checkout principal. `from` e o HEAD padrão continuam sendo resolvidos no checkout invocador. O switch de limpeza do painel do Forge continua ligado à linha oficial; ajuste retainOnArchive na linha deste bundle."
-      },
-      "author": "risaddex",
-      "homepage": "https://github.com/risaddex/dsh-plugins/tree/main/packages/dsh-plugin-worktree-root",
-      "repository": {
-        "url": "https://github.com/risaddex/dsh-plugins",
-        "directory": "packages/dsh-plugin-worktree-root"
-      },
-      "metadata": {
-        "category": "tools",
-        "keywords": [
-          "dsh-plugin",
-          "deepseek-harness",
-          "worktree",
-          "worktrees",
-          "git"
-        ]
-      },
-      "versions": [
-        {
-          "version": "0.1.0-rc.1",
-          "publishTimestamp": 1796901395,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
-            "path": "packages/dsh-plugin-worktree-root"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.5 <0.3.0"
           }
         }
       ]
@@ -869,7 +871,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
+            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
             "path": "packages/dsh-spec-anchored"
           }
         }
