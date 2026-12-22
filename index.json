@@ -28,6 +28,12 @@
           "pt-br": "Ferramentas"
         }
       },
+      "agents": {
+        "title": {
+          "en": "Agents",
+          "pt-br": "Agentes"
+        }
+      },
       "ui": {
         "title": {
           "en": "Interface",
@@ -57,12 +63,6 @@
           "en": "Permissions",
           "pt-br": "Permissões"
         }
-      },
-      "agents": {
-        "title": {
-          "en": "Agents",
-          "pt-br": "Agentes"
-        }
       }
     }
   },
@@ -78,11 +78,7 @@
         "pt-br": "Implementa mensagens A2A (Agent2Agent) entre sessões do DSH: endereça outra sessão por id, tarefa raiz ou tópico, entrega a mensagem a uma sessão ativa (e a acorda) ou a enfileira de forma durável para uma sessão fechada."
       },
       "author": "risaddex",
-      "homepage": "https://github.com/risaddex/dsh-plugins/tree/main/packages/dsh-plugin-a2a",
-      "repository": {
-        "url": "https://github.com/risaddex/dsh-plugins",
-        "directory": "packages/dsh-plugin-a2a"
-      },
+      "homepage": "https://www.npmjs.com/package/@risaddex/dsh-plugin-a2a",
       "metadata": {
         "category": "agents",
         "keywords": [
@@ -97,12 +93,9 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1796901395,
+          "publishTimestamp": 1796839931,
           "source": {
-            "type": "git",
-            "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "797266f191011697f47679ea02cbf661895de6a1",
-            "path": "packages/dsh-plugin-a2a"
+            "type": "npm"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5"
@@ -121,11 +114,7 @@
         "pt-br": "Faz do ai-memory a camada de memória global do harness: roda os hooks de ciclo de vida do DSH em toda sessão, encaminha o session id ao servidor MCP para o escopo nunca ser adivinhado, e adiciona um painel na barra esquerda com o inbox, o escopo resolvido e a configuração de conexão."
       },
       "author": "risaddex",
-      "homepage": "https://github.com/risaddex/dsh-plugins/tree/main/packages/dsh-plugin-ai-memory",
-      "repository": {
-        "url": "https://github.com/risaddex/dsh-plugins",
-        "directory": "packages/dsh-plugin-ai-memory"
-      },
+      "homepage": "https://www.npmjs.com/package/@risaddex/dsh-plugin-ai-memory",
       "metadata": {
         "category": "memory",
         "keywords": [
@@ -140,25 +129,9 @@
       "versions": [
         {
           "version": "0.1.1",
-          "publishTimestamp": 1796901395,
+          "publishTimestamp": 1796645988,
           "source": {
-            "type": "git",
-            "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "797266f191011697f47679ea02cbf661895de6a1",
-            "path": "packages/dsh-plugin-ai-memory"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.5"
-          }
-        },
-        {
-          "version": "0.1.0",
-          "publishTimestamp": 1796350052,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "03dd2677a865a97c2cb98a177c67857622ed51fd",
-            "path": "packages/dsh-plugin-ai-memory"
+            "type": "npm"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5"
@@ -200,7 +173,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "797266f191011697f47679ea02cbf661895de6a1",
+            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
             "path": "packages/dsh-plugin-auto-review-allow"
           },
           "engines": {
@@ -244,7 +217,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "797266f191011697f47679ea02cbf661895de6a1",
+            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
             "path": "packages/dsh-plugin-context-otel"
           },
           "engines": {
@@ -299,7 +272,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "797266f191011697f47679ea02cbf661895de6a1",
+            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
             "path": "packages/dsh-plugin-git-interactive-context"
           },
           "engines": {
@@ -341,7 +314,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "797266f191011697f47679ea02cbf661895de6a1",
+            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
             "path": "packages/dsh-plugin-guedder-toolset"
           },
           "engines": {
@@ -385,7 +358,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "797266f191011697f47679ea02cbf661895de6a1",
+            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
             "path": "packages/dsh-plugin-langsmith"
           },
           "engines": {
@@ -441,7 +414,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "797266f191011697f47679ea02cbf661895de6a1",
+            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
             "path": "packages/dsh-plugin-ombrello-toolset"
           },
           "engines": {
@@ -484,7 +457,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "797266f191011697f47679ea02cbf661895de6a1",
+            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
             "path": "packages/dsh-plugin-pencil"
           },
           "engines": {
@@ -531,7 +504,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "797266f191011697f47679ea02cbf661895de6a1",
+            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
             "path": "packages/dsh-plugin-pr-autofix"
           },
           "engines": {
@@ -580,7 +553,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "797266f191011697f47679ea02cbf661895de6a1",
+            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
             "path": "packages/dsh-plugin-prompt-map"
           },
           "engines": {
@@ -639,7 +612,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "797266f191011697f47679ea02cbf661895de6a1",
+            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
             "path": "packages/dsh-plugin-secure-env-ingress"
           },
           "engines": {
@@ -680,7 +653,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "797266f191011697f47679ea02cbf661895de6a1",
+            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
             "path": "packages/dsh-plugin-skill-installer"
           },
           "engines": {
@@ -700,11 +673,7 @@
         "pt-br": "Subagentes por nível: subagent_explore (baixo, só leitura), subagent_implement (médio) e subagent_delegate, que escolhe o nível pela tarefa com guarda de escrita/shell e um judge opcional. Um ledger de feedback e uma política ajustada offline tornam a decisão auto-melhorável; o agente principal fica no nível alto com o cache intacto."
       },
       "author": "risaddex",
-      "homepage": "https://github.com/risaddex/dsh-plugins/tree/main/packages/dsh-plugin-tier-router",
-      "repository": {
-        "url": "https://github.com/risaddex/dsh-plugins",
-        "directory": "packages/dsh-plugin-tier-router"
-      },
+      "homepage": "https://www.npmjs.com/package/@risaddex/dsh-plugin-tier-router",
       "metadata": {
         "category": "tools",
         "keywords": [
@@ -717,13 +686,10 @@
       },
       "versions": [
         {
-          "version": "0.4.0",
-          "publishTimestamp": 1797952507,
+          "version": "0.4.1",
+          "publishTimestamp": 1797955362,
           "source": {
-            "type": "git",
-            "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "797266f191011697f47679ea02cbf661895de6a1",
-            "path": "packages/dsh-plugin-tier-router"
+            "type": "npm"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.3"
@@ -800,7 +766,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "797266f191011697f47679ea02cbf661895de6a1",
+            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
             "path": "packages/dsh-plugin-worktree-root"
           },
           "engines": {
@@ -903,7 +869,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "797266f191011697f47679ea02cbf661895de6a1",
+            "commit": "ff11d3a5299cf906b8e455ab3e4eaf4b4212ffeb",
             "path": "packages/dsh-spec-anchored"
           }
         }
