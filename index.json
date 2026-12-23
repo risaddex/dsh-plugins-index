@@ -173,7 +173,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
+            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
             "path": "packages/dsh-plugin-auto-review-allow"
           },
           "engines": {
@@ -217,7 +217,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
+            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
             "path": "packages/dsh-plugin-connect-cards"
           },
           "engines": {
@@ -261,7 +261,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
+            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
             "path": "packages/dsh-plugin-context-otel"
           },
           "engines": {
@@ -279,6 +279,48 @@
           },
           "engines": {
             "dsh": ">=0.2.2-rc.3"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@risaddex/dsh-plugin-forge-gitea",
+      "title": {
+        "en": "Gitea forge",
+        "pt-br": "Forge Gitea"
+      },
+      "description": {
+        "en": "Adds Gitea to the Code review panel and gives the agent tools for pull requests, issues and Actions runs, using the gt CLI on the host.",
+        "pt-br": "Adiciona o Gitea ao painel Code review e dá ao agente tools para pull requests, issues e runs do Actions, usando o CLI gt do host."
+      },
+      "author": "risaddex",
+      "homepage": "https://github.com/risaddex/dsh-plugins/tree/main/packages/dsh-plugin-forge-gitea",
+      "repository": {
+        "url": "https://github.com/risaddex/dsh-plugins",
+        "directory": "packages/dsh-plugin-forge-gitea"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "dsh-plugin",
+          "deepseek-harness",
+          "forge",
+          "gitea",
+          "pull-request"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798033471,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/risaddex/dsh-plugins",
+            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
+            "path": "packages/dsh-plugin-forge-gitea"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.4 <0.4.0"
           }
         }
       ]
@@ -316,7 +358,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
+            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
             "path": "packages/dsh-plugin-git-interactive-context"
           },
           "engines": {
@@ -358,7 +400,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
+            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
             "path": "packages/dsh-plugin-guedder-toolset"
           },
           "engines": {
@@ -402,7 +444,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
+            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
             "path": "packages/dsh-plugin-langsmith"
           },
           "engines": {
@@ -458,7 +500,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
+            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
             "path": "packages/dsh-plugin-ombrello-toolset"
           },
           "engines": {
@@ -501,7 +543,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
+            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
             "path": "packages/dsh-plugin-pencil"
           },
           "engines": {
@@ -548,7 +590,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
+            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
             "path": "packages/dsh-plugin-pr-autofix"
           },
           "engines": {
@@ -593,15 +635,15 @@
       "versions": [
         {
           "version": "0.2.0",
-          "publishTimestamp": 1796301520,
+          "publishTimestamp": 1797972468,
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
+            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
             "path": "packages/dsh-plugin-prompt-map"
           },
           "engines": {
-            "dsh": "0.2.2-rc.5"
+            "dsh": "0.2.2-rc.5 || ^0.3.0-rc.2"
           }
         },
         {
@@ -656,7 +698,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
+            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
             "path": "packages/dsh-plugin-secure-env-ingress"
           },
           "engines": {
@@ -693,15 +735,15 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1796296905,
+          "publishTimestamp": 1797972468,
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
+            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
             "path": "packages/dsh-plugin-skill-installer"
           },
           "engines": {
-            "dsh": "0.2.2-rc.5"
+            "dsh": "0.2.2-rc.5 || ^0.3.0-rc.2"
           }
         }
       ]
@@ -871,7 +913,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "9f3a2faabcd4f429c7aa307d531d131434deaec7",
+            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
             "path": "packages/dsh-spec-anchored"
           }
         }
@@ -902,6 +944,13 @@
         ]
       },
       "versions": [
+        {
+          "version": "0.3.0",
+          "publishTimestamp": 1798066600,
+          "source": {
+            "type": "npm"
+          }
+        },
         {
           "version": "0.2.1",
           "publishTimestamp": 1796645497,
