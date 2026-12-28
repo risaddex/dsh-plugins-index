@@ -27,7 +27,7 @@ HTTP without credentials, while the plugin repositories are private.
 | [@risaddex/dsh-plugin-tool-diet](https://github.com/risaddex/dsh-plugins-index) | 0.2.0 | Hide tool schemas nobody calls (legacy aliases by default, plus any tool you name) so they stop riding in every model request. |
 | [dsh-skills-deck](https://github.com/risaddex/dsh-plugins-index) | 2.2.0 | Bundles Matt Pocock's engineering and productivity skills and an issue-tracker deck: maps, specs and tickets on GitHub, GitLab, local Markdown or Linear, with English as the default language. |
 | [dsh-spec-anchored](https://github.com/risaddex/dsh-plugins) | 0.2.0 | The spec-anchored method as a plugin: sa-* skills, implementation protocol, agent contracts and policy, plus a progress panel that projects specs/ and .agent-runs/ (capability stage, run phase, ID coverage, terminal). |
-| [@risaddex/event-relay-dsh-adapter](https://github.com/risaddex/dsh-plugins-index) | 0.3.0 | Central event relay (GitHub, Gitea, Alertmanager/Grafana and generic webhooks) with a DSH adapter: per-Mac long-poll consumer, durable local state, event cards grouped by subject, optional wake, and the fixed relay_subscribe/unsubscribe/unseen/accept/dismiss tools. |
+| [@risaddex/event-relay-dsh-adapter](https://github.com/risaddex/dsh-plugins-index) | 0.4.0 | Central event relay (GitHub, Gitea, Alertmanager/Grafana and generic webhooks) with a DSH adapter: per-Mac long-poll consumer, durable local state, event cards grouped by subject, optional wake, and the fixed relay_subscribe/unsubscribe/unseen/accept/dismiss tools. |
 
 ## Add it to DeepSeek Harness
 

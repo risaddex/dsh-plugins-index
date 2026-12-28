@@ -173,7 +173,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
+            "commit": "973147b24a0fea47e72e41aa4c708b9d34d4a3a2",
             "path": "packages/dsh-plugin-auto-review-allow"
           },
           "engines": {
@@ -217,7 +217,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
+            "commit": "973147b24a0fea47e72e41aa4c708b9d34d4a3a2",
             "path": "packages/dsh-plugin-connect-cards"
           },
           "engines": {
@@ -261,7 +261,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
+            "commit": "973147b24a0fea47e72e41aa4c708b9d34d4a3a2",
             "path": "packages/dsh-plugin-context-otel"
           },
           "engines": {
@@ -316,7 +316,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
+            "commit": "973147b24a0fea47e72e41aa4c708b9d34d4a3a2",
             "path": "packages/dsh-plugin-forge-gitea"
           },
           "engines": {
@@ -358,7 +358,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
+            "commit": "973147b24a0fea47e72e41aa4c708b9d34d4a3a2",
             "path": "packages/dsh-plugin-git-interactive-context"
           },
           "engines": {
@@ -400,7 +400,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
+            "commit": "973147b24a0fea47e72e41aa4c708b9d34d4a3a2",
             "path": "packages/dsh-plugin-guedder-toolset"
           },
           "engines": {
@@ -444,7 +444,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
+            "commit": "973147b24a0fea47e72e41aa4c708b9d34d4a3a2",
             "path": "packages/dsh-plugin-langsmith"
           },
           "engines": {
@@ -500,7 +500,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
+            "commit": "973147b24a0fea47e72e41aa4c708b9d34d4a3a2",
             "path": "packages/dsh-plugin-ombrello-toolset"
           },
           "engines": {
@@ -543,7 +543,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
+            "commit": "973147b24a0fea47e72e41aa4c708b9d34d4a3a2",
             "path": "packages/dsh-plugin-pencil"
           },
           "engines": {
@@ -590,7 +590,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
+            "commit": "973147b24a0fea47e72e41aa4c708b9d34d4a3a2",
             "path": "packages/dsh-plugin-pr-autofix"
           },
           "engines": {
@@ -639,7 +639,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
+            "commit": "973147b24a0fea47e72e41aa4c708b9d34d4a3a2",
             "path": "packages/dsh-plugin-prompt-map"
           },
           "engines": {
@@ -698,7 +698,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
+            "commit": "973147b24a0fea47e72e41aa4c708b9d34d4a3a2",
             "path": "packages/dsh-plugin-secure-env-ingress"
           },
           "engines": {
@@ -739,7 +739,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
+            "commit": "973147b24a0fea47e72e41aa4c708b9d34d4a3a2",
             "path": "packages/dsh-plugin-skill-installer"
           },
           "engines": {
@@ -913,7 +913,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/risaddex/dsh-plugins",
-            "commit": "67af459ce74c7fda3f1bdaccd32e782fe86577cb",
+            "commit": "973147b24a0fea47e72e41aa4c708b9d34d4a3a2",
             "path": "packages/dsh-spec-anchored"
           }
         }
@@ -945,10 +945,13 @@
       },
       "versions": [
         {
-          "version": "0.3.0",
-          "publishTimestamp": 1798066600,
+          "version": "0.4.0",
+          "publishTimestamp": 1798458272,
           "source": {
             "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.4.0-alpha.1"
           }
         },
         {
